@@ -186,3 +186,14 @@ header p{
 .footer p{
     color: white;
 }
+
+@media (min-width: 1440px){
+    .hero-2{
+        margin: 0;
+        padding: 0 20px 0 20px;
+        background-color: #F5F4EE;
+        justify-content: space-between;
+        justify-content: center;    
+        display: flex;
+    }
+}
