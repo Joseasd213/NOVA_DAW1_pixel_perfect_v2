@@ -1,0 +1,186 @@
+/*Body*/
+
+body{
+    font-family: Arial, Helvetica, sans-serif;
+    margin: 0;
+    padding: 0;
+}
+
+/*General attributes*/
+
+img{
+    width: 360px;
+    border-radius: 10px;
+}
+
+header{
+    background-color: #182723;
+}
+
+/*Letters*/
+
+h1{
+    font-size: 76px;
+    line-height: 75px;
+}
+
+h2{
+    font-size: 46px;
+}
+
+h3{
+    font-size: 25px;}
+
+/*Header*/
+.header-content{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    justify-content: space-between;
+}
+
+.header-contents{
+    gap: 10px;
+    flex-direction: column;
+    padding: 20px;
+    padding-bottom: 20px;
+    display: flex;
+    justify-content: start;
+    margin: 0px;
+}
+
+/*Class*/
+
+/*Header*/
+
+.button-img{
+    gap: 20px;
+    display: flex;
+    align-items: center;
+    text-align: center;
+    justify-content: center;
+    padding: 0 11px;
+    border-radius: 4px;
+    background-color: #CAFF52;
+    text-align: center;
+    align-items: center; 
+    flex-direction: unset;
+}
+.button-img p{
+    color: black;
+}
+
+header p{
+    color: white;
+}
+
+/*Main*/
+
+.hero{
+    border-top: grey solid;
+    margin: 0;
+    padding: 0 20px 50px 20px;
+    background-color: #182723;
+    justify-content: start;
+    flex-direction: column;
+}
+
+.hero h1{
+    color: white;
+    margin: 0px;
+    padding: 0px;
+}
+.hero p{
+    color: white;
+}
+
+.dates-places{
+    justify-content: start;
+    gap: 20px;
+    display: flex;
+}
+
+.explanation{
+    width: 320px;
+}
+.button-img-2{
+    gap: 20px;
+    display: flex;
+    align-items: center;
+    text-align: center;
+    justify-content: center;
+    padding: 0 11px;
+    border-radius: 4px;
+    background-color: #CAFF52;
+    text-align: center;
+    align-items: center; 
+    flex-direction: unset;
+    width: 250px;
+}
+.button-img-2 p{
+    color: black;
+}
+
+/*Others*/
+.image-nova{
+    
+}
+/*Icons*/
+
+.logo{
+    width: 99px;
+}
+.icon{
+    width: 19px;
+}
+
+/*Line*/
+
+.line{
+    justify-content: center;
+    display: flex;
+    background-color: #CAFF52;
+    justify-content: space-around;
+}
+
+/*Second-Half*/
+.hero-2{
+    margin: 0;
+    padding: 0 20px 0 20px;
+    justify-content: start;
+    flex-direction: column;
+    display: flex;
+}
+
+.hero-2 p{
+    margin: 0;
+    padding: 35px 0 0 0;
+}
+
+.hero-2 h2{
+    margin: 0;
+    padding: 20px 0 0 0;
+}
+
+/*Tabla*/
+
+.tablas{
+    padding: 20px 0;
+    justify-content: center;
+    flex-direction: column;
+    display: flex;
+}
+
+.tabla{
+    align-items: center;
+    text-align: center;
+}
+/*Footer*/
+.footer{
+    padding: 20px;
+    background-color: #182723;
+}
+
+.footer p{
+    color: white;
+}
